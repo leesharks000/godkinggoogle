@@ -8,7 +8,7 @@ date: 2026-12-30
 content_type: Journal article (Transactions of the Semantic Economy Institute); empirical results report with supplementary document and data release
 license: CC-BY-4.0
 substrate: AI-assisted (substrate). Composed under Lee Sharks's direction, 2026-12-30. The captures were run and pasted by him from his phone; the study's objections, the PC-014 exclusion, the title, the turn from registration form to evidence, the account of the discourse toll, and the governing question of version 1.1 and its tie to the ontological economy and attribution sharding lines are his. Drafted by Claude (Anthropic; TACHYON) in session; reviewer reports, including ChatGPT's (OpenAI), were evaluated against the data before incorporation.
-version: v1.0
+version: v1.1
 related_ids: "#1885 (Engineered Erasure v1.0: the version this one supersedes); #1873 (Transactional Erasure Skew: the registration whose results this reports); #1884 (Addendum 2: the capture schedule run); #1634 (Ontological Economy: ontology laundering, entity substitution as transfer, the ontological bill); #185 (The Steganographic Bracket: attribution sharding and the family-level audit); #1736 (Attribution Sharding); #1666 (The Margin of Flattening); #1527 (Absence-as-Nonexistence); #1849 (The Country Club at the Retrieval Gate: SearchInject); #716 (Provenance Erasure Rate); #157 (Erasure Skew v3); supplementary: https://www.alexanarch.org/data/releases/EA-ES-PC-01/ENGINEERED-ERASURE-CAPTURE-REPORT.md; data: https://www.alexanarch.org/data/releases/EA-ES-PC-01/; captures: https://www.alexanarch.org/captures/"
 axn_schema_version: v2
 protocol_version: alexanarch-deposit-protocol/v1
